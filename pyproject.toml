@@ -11,6 +11,7 @@ dependencies = []
 
 [project.scripts]
 advent-of-code-2026 = "advent_of_code_2026:main"
+aoc = "advent_of_code_2026:main"
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]
